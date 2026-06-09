@@ -6,7 +6,7 @@ import { createClient } from "@supabase/supabase-js";
 // ---- Supabase client (publishable key is safe in frontend; RLS protects data) ----
 const SUPABASE_URL = "https://ufaafnplnzehdgigghyf.supabase.co";
 const SUPABASE_KEY =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVmYWFmbnBsbnplaGRnaWdnaHlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDkyOTc3MjcsImV4cCI6MjA2NDg3MzcyN30.tw7TBdMEfzsKBkLijEGhCg_uPfKa960p-x4raxU9XiU";
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVmYWFmbnBsbnplaGRnaWdnaHlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA5NDMyNjcsImV4cCI6MjA5NjUxOTI2N30.xe4fUV88759V_tWE6Ad_r5NkCbX5JM6V8YWMWDzznns";
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const CLINIC = { name: "Bright Smile Dental", id: "bright_smile_demo" };
